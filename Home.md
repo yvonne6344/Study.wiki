@@ -1,4 +1,5 @@
-Welcome to my wiki!
+### Welcome to my wiki!
+I'm a junior iOS Developer.
 
 【作品集】
 
